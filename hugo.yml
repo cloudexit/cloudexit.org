@@ -105,7 +105,7 @@ params:
   ui:
     compare: true
     preset: paper
-    preset_menu: [paper, slate, ink, terminal]
+    preset_menu: [paper, slate, github, ink, news, terminal]
     typography: technical
     theme_color: '#164b63'
     theme_color_dark: '#78c5e6'
