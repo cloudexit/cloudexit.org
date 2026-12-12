@@ -62,6 +62,7 @@ Cold tiers often bill a minimum object size:
 | S3 Glacier Instant | `128 KB` | `90 days` | — |
 | S3 Glacier Flexible / Deep Archive | object bytes | `90 / 180 days` | `40 KB/object` |
 | OSS IA / Archive / Cold / Deep Cold | `64 KB` | `30 / 60 / 180 / 180 days` | product-specific |
+{.wide}
 
 A 1 KB object can therefore consume 128× or 64× its logical size on the bill;
 a 10 KB object consumes 12.8× or 6.4×. Before moving data to a colder tier,

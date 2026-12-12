@@ -10889,15 +10889,17 @@
     },
     {
       "path": "content/authors/vonng/_index.md",
-      "bytes": 950,
-      "sha256": "ec9c9a107e6f159ff97ab5b62822614e1a3194622dc6cdc87d0d5dccce5360cc",
-      "import_sha256": "ec9c9a107e6f159ff97ab5b62822614e1a3194622dc6cdc87d0d5dccce5360cc"
+      "bytes": 948,
+      "sha256": "54591f3a30675d3d5518ecc12feabdf1733b9089e8b731f019216e33be3b6983",
+      "import_sha256": "ec9c9a107e6f159ff97ab5b62822614e1a3194622dc6cdc87d0d5dccce5360cc",
+      "editorially_modified": true
     },
     {
       "path": "content/authors/vonng/_index.zh.md",
-      "bytes": 915,
-      "sha256": "cf0f62dbbbcb5b64b9e8ef5a5c4a510702d0daef2c9572d5cb69fd83db798d4c",
-      "import_sha256": "cf0f62dbbbcb5b64b9e8ef5a5c4a510702d0daef2c9572d5cb69fd83db798d4c"
+      "bytes": 928,
+      "sha256": "6c9f57f9836da0d7d9d9f7e4f65d4615fd2b38a63c581b8fa592faddfba30475",
+      "import_sha256": "cf0f62dbbbcb5b64b9e8ef5a5c4a510702d0daef2c9572d5cb69fd83db798d4c",
+      "editorially_modified": true
     },
     {
       "path": "content/authors/wang-xiaorui/_index.zh.md",
@@ -10942,15 +10944,15 @@
     "article_files": 1273,
     "article_bytes": 168588533,
     "support_files": 109,
-    "support_bytes": 3545423,
+    "support_bytes": 3545434,
     "editorially_modified_files": 239,
     "editorially_added_files": 0,
     "editorially_removed_files": 1
   },
   "editorial_revision": {
     "schema": 1,
-    "updated_at": "2026-11-28T10:02:48.761289+00:00",
-    "note": "upgrade OINK to v1.7.0 and adopt native click-to-play video card",
+    "updated_at": "2026-12-12T10:47:41.026567+00:00",
+    "note": "Update the contributor profile links in the English and Chinese author pages",
     "removed_import_files": [
       {
         "path": "content/blog/rds/rds.en.md",

@@ -8,7 +8,7 @@ images: [img/vonng.jpg]
 PostgreSQL 专家，数据库老司机，云计算泥石流。
 
 架构师，DBA，全栈工程师 @ TanTan，Alibaba，Apple。
-独立开源贡献者，[GitStar Ranking 585](https://gitstar-ranking.com/Vonng)，[国区活跃 Top20](https://committers.top/china)。
+独立开源贡献者，[GitStar Ranking 585](https://gitstar-ranking.com/Vonng)，[Top Committer Global #187](https://www.star-history.com/vonng)。
 [DDIA](https://ddia.vonng.com) / [PG Internal](https://pgint.vonng.com) 中文版译者，公众号《老冯云数》，数据库 KOL。
 
 ## 其他链接

@@ -10,7 +10,7 @@ been working on PostgreSQL infrastructure since 2018.
 
 Architect, DBA and full-stack engineer @ TanTan, Alibaba and Apple.
 Independent open source contributor — [GitStar Ranking 585](https://gitstar-ranking.com/Vonng),
-[Top 20 active committers in China](https://committers.top/china).
+[Top Committer Global #187](https://www.star-history.com/vonng).
 Chinese translator of [DDIA](https://ddia.vonng.com) and [PostgreSQL Internals](https://pgint.vonng.com).
 
 ## Elsewhere

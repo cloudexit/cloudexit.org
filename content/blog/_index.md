@@ -15,6 +15,7 @@ comments: false
 profile:
   avatar: img/hero-cloud.jpg
   headline: Cloud exit, data sovereignty, and self-hosting
+blog_index_toggle: true
 cascade:
   type: blog
   page_width: normal

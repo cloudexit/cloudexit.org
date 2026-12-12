@@ -13,6 +13,7 @@ comments: false
 profile:
   avatar: img/hero-cloud.jpg
   headline: 下云、数据主权与基础设施自建
+blog_index_toggle: true
 cascade:
   type: blog
   page_width: normal
